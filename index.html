@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KINETIC™ — Sculpted by Motion & Light</title>
+  <meta name="description" content="Experience KINETIC™, an interactive journey through motion, fluidity, and state-of-the-art engineering. Scroll to explore the future of visual design.">
+  
+  <!-- Preload fonts for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Premium Preloader -->
+  <div id="preloader-overlay" class="preloader-overlay">
+    <div class="preloader-content">
+      <div class="logo-spinner">
+        <div class="spinner-ring"></div>
+        <span class="logo-text">K</span>
+      </div>
+      <h2 class="preloader-title">Preloading Experience</h2>
+      <div class="progress-bar-container">
+        <div id="preloader-progress" class="progress-bar" style="width: 0%;"></div>
+      </div>
+      <p id="preloader-status" class="preloader-status">Initializing assets...</p>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header id="main-header" class="main-header">
+    <div class="header-container">
+      <a href="#" class="brand-logo" id="logo-link">
+        <span class="gradient-text">KINETIC™</span>
+      </a>
+      <nav class="nav-links" id="main-navigation">
+        <a href="#hero-section" class="nav-item">Overview</a>
+        <a href="#animation-trigger" class="nav-item">Design</a>
+        <a href="#specifications" class="nav-item">Specs</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-primary" id="cta-header-btn">Explore Now</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Landing Section -->
+  <section id="hero-section" class="hero-section">
+    <div class="hero-gradient-glow"></div>
+    <div class="hero-container">
+      <h1 class="hero-title">
+        <span class="title-sub">INTRODUCING THE NEXT EVOLUTION</span>
+        <span class="title-main">Sculpted by<br><span class="gradient-text-alt">Motion & Light</span></span>
+      </h1>
+      <p class="hero-subtitle">
+        A symphony of form and physics. Scroll down to unpack the intricate engineering hidden within.
+      </p>
+      <div class="scroll-indicator" id="scroll-prompt">
+        <span class="scroll-text">Scroll to Explore</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Scroll Animation Section -->
+  <div id="animation-trigger" class="animation-trigger">
+    <!-- Sticky Container for Canvas -->
+    <div class="canvas-sticky-wrapper" id="canvas-sticky-wrapper">
+      <canvas id="animation-canvas"></canvas>
+      
+      <!-- Interactive Scroll Indicators / Overlays -->
+      <div class="overlay-container" id="scroll-overlays">
+        
+        <!-- Slide 1 (approx 15% - 35% scroll) -->
+        <div class="text-slide" id="slide-1" data-start="15" data-end="35">
+          <div class="slide-card glass">
+            <span class="slide-tag">01 / ENGINEERING</span>
+            <h3>Precision Tolerances</h3>
+            <p>Every dynamic curve is calibrated down to the micrometer, ensuring perfect aerodynamic flow and structural equilibrium.</p>
+          </div>
+        </div>
+        
+        <!-- Slide 2 (approx 38% - 58% scroll) -->
+        <div class="text-slide" id="slide-2" data-start="38" data-end="58">
+          <div class="slide-card glass">
+            <span class="slide-tag">02 / FLUIDITY</span>
+            <h3>Dynamic Kinetic Shell</h3>
+            <p>A reactive outer surface that adapts and morphs visually to lighting, highlighting its seamless, premium contour design.</p>
+          </div>
+        </div>
+
+        <!-- Slide 3 (approx 62% - 82% scroll) -->
+        <div class="text-slide" id="slide-3" data-start="62" data-end="82">
+          <div class="slide-card glass">
+            <span class="slide-tag">03 / PERFORMANCE</span>
+            <h3>Limitless Possibilities</h3>
+            <p>Engineered without compromise, combining ultra-lightweight carbon composites with high-tensile visual elegance.</p>
+          </div>
+        </div>
+
+        <!-- Slide 4 (approx 85% - 98% scroll) -->
+        <div class="text-slide" id="slide-4" data-start="85" data-end="98">
+          <div class="slide-card glass">
+            <span class="slide-tag">04 / THE FUTURE</span>
+            <h3>Experience KINETIC™</h3>
+            <p>Where design transcends aesthetics. It is not just how it looks; it is how it performs under extreme motion.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Specifications Grid Section -->
+  <section id="specifications" class="specifications-section">
+    <div class="specs-glow"></div>
+    <div class="specs-container">
+      <div class="specs-header">
+        <h2 class="specs-section-title">Designed for Excellence</h2>
+        <p class="specs-section-subtitle">Pioneering specifications that define the future of interactive art and product design.</p>
+      </div>
+      
+      <div class="specs-grid">
+        <div class="spec-card glass" id="spec-card-1">
+          <div class="spec-icon">✦</div>
+          <h3>240 FPS Capture</h3>
+          <p>Unprecedented temporal resolution capturing micro-movements of light on metal.</p>
+        </div>
+        <div class="spec-card glass" id="spec-card-2">
+          <div class="spec-icon">✦</div>
+          <h3>Dynamic Fit</h3>
+          <p>Retina-ready rendering that dynamically adapts to high-density screen configurations.</p>
+        </div>
+        <div class="spec-card glass" id="spec-card-3">
+          <div class="spec-icon">✦</div>
+          <h3>Physics Driven</h3>
+          <p>Scrolling speed maps directly to frame-based kinetic inertia for seamless tactile response.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / CTA Section -->
+  <footer id="main-footer" class="main-footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h2 class="gradient-text">KINETIC™</h2>
+          <p>Redefining visual depth through interactions that feel alive.</p>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h3>Stay in Motion</h3>
+          <p>Sign up to receive updates on upcoming dynamic interactive designs.</p>
+          <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+            <input type="email" placeholder="Enter your email address" required id="newsletter-email">
+            <button type="submit" class="btn-submit" id="btn-submit-newsletter">Join Now</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 KINETIC™ Design. All rights reserved. Sculpted in virtual space.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link">Instagram</a>
+          <a href="#" class="social-link">Twitter</a>
+          <a href="#" class="social-link">Vimeo</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
